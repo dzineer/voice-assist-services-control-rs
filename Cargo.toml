@@ -1,0 +1,17 @@
+[package]
+name = "voice-assist-services-control"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.31"
+tray-icon = "0.19"
+chrono = "0.4"
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = "z"
+strip = true
+lto = true
